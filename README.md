@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey, I'm ShadowPhantom32
 
-<!--
-**ShadowPhantom32/ShadowPhantom32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer · Thai & Danish
 
-Here are some ideas to get you started:
+> Hi all, I'm an AI engineer. Reading source code for fun. Enjoys writing TypeScript & Next.js. Speaks Japanese & Bulgarian. Loves fishing. 🎧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🔭 Currently building a weekend experiment
+- 📍 Based in Wroclaw, Poland
+
+### Daily drivers
+
+- C, Swift & iOS, SQL, Kotlin & Android, Rust, TypeScript & React
+
+_Feel free to reach out if something here resonates._
